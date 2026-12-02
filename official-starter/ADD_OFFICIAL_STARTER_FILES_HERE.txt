@@ -1,0 +1,1 @@
+Place copies of the official starter files here after extracting the EdBytes ZIP. Keep a separate untouched backup. Read START-HERE.md and follow the official instructions. Do not modify the supplied .pcap.

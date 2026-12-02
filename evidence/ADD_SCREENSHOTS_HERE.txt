@@ -1,0 +1,5 @@
+Save two genuine screenshots from Wireshark in this folder:
+1. http-filter.png – show the `http` display filter and method/path fields.
+2. dns-filter.png – show the `dns` display filter and requested training name.
+
+Do not create mock screenshots. Capture evidence from the supplied official synthetic .pcap.
